@@ -1,0 +1,19 @@
+/* ЖилКонтур — стили сайта. Цвета и шрифты меняются в :root */
+:root {
+  --background:#ffffff; --foreground:#5e6f88;
+  --primary:#022251; --primary-foreground:#ffffff;
+  --secondary:#f5f6f8; --secondary-foreground:#5e6f88;
+  --tertiary:#a5b1c0; --muted:#f5f6f8; --muted-foreground:#67707D;
+  --accent:#a5b1c0; --accent-foreground:#35445C;
+  --destructive:#ef4444; --card:#f0f4f5; --card-foreground:#5e6f88;
+  --border:#cfd5de; --input:#cfd5de; --ring:#022251; --radius:2px;
+  --font-sans:Inter,system-ui,sans-serif; --font-mono:"JetBrains Mono",ui-monospace,monospace;
+  --primary-text:#022251; --secondary-text:#6F6F71;
+}
+html { scroll-behavior:smooth; }
+body { font-family:var(--font-sans); background:var(--background); color:var(--foreground); -webkit-font-smoothing:antialiased; }
+h1,h2,h3,h4 { font-family:var(--font-sans); }
+section[id] { scroll-margin-top:4.5rem; }
+.text-primary { color:var(--primary-text); }
+.nav-link.is-active { color:var(--primary-text); box-shadow:inset 0 -2px 0 var(--primary); }
+@media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto;} }

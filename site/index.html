@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ООО «Диалог» — обслуживание многоквартирных домов в Кирове</title>
+  <meta name="description" content="ООО «Диалог» — обслуживание многоквартирных домов в Кирове для собственников помещений и советов домов. Аварийная служба: 75-40-09.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23022251'/%3E%3Ctext x='32' y='42' font-size='28' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3E%D0%96%D0%9A%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+  <style type="text/tailwindcss">
+    @theme inline {
+      --color-background: var(--background);
+      --color-foreground: var(--foreground);
+      --color-primary: var(--primary);
+      --color-primary-foreground: var(--primary-foreground);
+      --color-secondary: var(--secondary);
+      --color-muted: var(--muted);
+      --color-muted-foreground: var(--muted-foreground);
+      --color-accent: var(--accent);
+      --color-accent-foreground: var(--accent-foreground);
+      --color-card: var(--card);
+      --color-card-foreground: var(--card-foreground);
+      --color-border: var(--border);
+      --color-ring: var(--ring);
+      --radius-sm: calc(var(--radius) - 4px);
+      --radius-md: calc(var(--radius) - 2px);
+    }
+  </style>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-background text-foreground">
+
+<!-- ШАПКА -->
+<header class="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur">
+  <div class="mx-auto flex h-16 max-w-[1240px] items-center justify-between gap-4 px-4 sm:px-6">
+    <a href="#top" class="flex items-center gap-2.5 text-primary" aria-label="Диалог — наверх">
+      <span class="flex size-9 items-center justify-center border border-primary font-mono text-xs font-semibold">Д</span>
+      <span class="text-base font-semibold tracking-tight">Диалог</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-1" aria-label="Основная навигация">
+      <a href="#about" class="nav-link px-4 py-5 text-sm font-medium text-foreground hover:text-primary transition-colors">О компании</a>
+      <a href="#principles" class="nav-link px-4 py-5 text-sm font-medium text-foreground hover:text-primary transition-colors">Принципы</a>
+      <a href="#steps" class="nav-link px-4 py-5 text-sm font-medium text-foreground hover:text-primary transition-colors">Этапы</a>
+      <a href="#documents" class="nav-link px-4 py-5 text-sm font-medium text-foreground hover:text-primary transition-colors">Документы</a>
+      <a href="#contacts" class="nav-link px-4 py-5 text-sm font-medium text-foreground hover:text-primary transition-colors">Контакты</a>
+      <a href="#law" class="nav-link px-4 py-5 text-sm font-medium text-foreground hover:text-primary transition-colors">Важно знать</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="tel:754009" class="flex items-center gap-2 text-sm font-semibold text-primary" aria-label="Аварийная служба 75-40-09">
+        <iconify-icon icon="lucide:phone-call" class="size-4"></iconify-icon>
+        <span class="hidden sm:flex flex-col leading-tight text-xs font-normal text-foreground">Аварийная служба<b class="text-sm font-semibold text-primary">75-40-09</b></span>
+        <span class="sm:hidden">75-40-09</span>
+      </a>
+      <button id="burger" class="lg:hidden inline-flex size-10 items-center justify-center border border-border text-primary" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+        <iconify-icon icon="lucide:menu" class="size-5"></iconify-icon>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-menu" class="hidden lg:hidden border-t border-border bg-background" aria-label="Мобильная навигация">
+    <div class="mx-auto flex max-w-[1240px] flex-col px-4 py-2 sm:px-6">
+      <a href="#about" class="py-3 text-base font-medium text-foreground border-b border-border last:border-0">О компании</a>
+      <a href="#principles" class="py-3 text-base font-medium text-foreground border-b border-border last:border-0">Принципы</a>
+      <a href="#steps" class="py-3 text-base font-medium text-foreground border-b border-border last:border-0">Этапы</a>
+      <a href="#documents" class="py-3 text-base font-medium text-foreground border-b border-border last:border-0">Документы</a>
+      <a href="#contacts" class="py-3 text-base font-medium text-foreground border-b border-border last:border-0">Контакты</a>
+      <a href="#law" class="py-3 text-base font-medium text-foreground border-b border-border last:border-0">Важно знать</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="lg:grid lg:min-h-[600px] lg:grid-cols-12 items-stretch">
+  <div class="lg:col-span-6 flex flex-col justify-center px-4 py-12 sm:px-6 sm:py-16 lg:py-20 lg:pr-12 lg:pl-[max(1.5rem,calc((100vw-1240px)/2+1.5rem))]">
+    <div class="max-w-xl">
+      <span class="inline-block mb-6 px-2.5 py-1 text-xs font-medium tracking-wide uppercase border border-border rounded-sm bg-muted/40">Обслуживающая компания · Киров</span>
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight leading-[1.15] text-balance">ООО «Диалог»</h1>
+      <p class="mt-6 text-lg sm:text-xl leading-relaxed text-balance">Обслуживание многоквартирных домов в Кирове — для собственников помещений и советов домов.</p>
+      <div class="mt-8 sm:mt-10 flex flex-col sm:flex-row gap-3 sm:gap-4">
+        <a href="tel:+79195284882" class="inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-sm bg-primary px-6 text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors">
+          <iconify-icon icon="lucide:phone" class="size-4"></iconify-icon>Обсудить обслуживание дома
+        </a>
+        <a href="#about" class="inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-sm border border-border px-6 text-sm font-medium hover:bg-muted transition-colors">
+          О компании<iconify-icon icon="lucide:arrow-right" class="size-4"></iconify-icon>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="lg:col-span-6 relative min-h-[300px] sm:min-h-[420px] lg:h-[600px] bg-muted overflow-hidden">
+    <img src="img/hero.jpg" alt="Многоквартирный жилой дом в Кирове" class="h-full w-full object-cover object-center aspect-[4/3] lg:aspect-auto">
+  </div>
+</section>
+
+
+<!-- О КОМПАНИИ -->
+<section id="about" class="py-12 md:py-16">
+  <div class="mx-auto max-w-[1240px] px-4 sm:px-6">
+    <div class="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-12">
+      <div class="lg:col-span-5">
+        <div class="mb-4 h-[2px] w-6 bg-primary"></div>
+        <h2 class="text-2xl sm:text-3xl lg:text-[2.25rem] font-semibold leading-tight tracking-[-0.015em]">О компании</h2>
+        <p class="mt-4 text-base leading-relaxed">Молодая команда в составе группы компаний, обслуживающей многоквартирные дома Кирова и ближайших районов.</p>
+      </div>
+      <div class="lg:col-span-7 space-y-5">
+        <p class="text-base sm:text-lg leading-[1.55]">ООО «Диалог» — молодая компания, которая входит в группу компаний по обслуживанию многоквартирных домов. Сегодня в обслуживании группы около 200 домов в Кирове и ближайших районах.</p>
+        <p class="text-sm sm:text-base leading-[1.55]">У нас собственная аварийная служба, в штате которой работают профессионалы своего дела. Мы открыты к обсуждению любых проблем в вашем доме и вместе с собственниками и советами домов ищем решения.</p>
+        <p class="text-sm sm:text-base leading-[1.55]">Мы берём на себя содержание и текущий ремонт общего имущества, аварийно-диспетчерское обслуживание и организацию общих собраний. Все обязательства и зоны ответственности фиксируются в договоре, а объёмы и стоимость работ согласуются с собственниками.</p>
+        <div class="grid grid-cols-1 gap-px overflow-hidden rounded-md border border-border bg-border sm:grid-cols-3">
+          <div class="bg-background p-5"><div class="text-2xl font-semibold text-primary">~200</div><div class="mt-1 text-sm">домов в обслуживании группы компаний</div></div>
+          <div class="bg-background p-5"><div class="text-2xl font-semibold text-primary">Своя</div><div class="mt-1 text-sm">аварийная служба с профессионалами в штате</div></div>
+          <div class="bg-background p-5"><div class="text-2xl font-semibold text-primary">Киров</div><div class="mt-1 text-sm">и ближайшие районы</div></div>
+        </div>
+        <dl class="grid grid-cols-1 gap-4 border-t border-border pt-6 sm:grid-cols-2">
+          <div><dt class="text-xs font-medium uppercase tracking-wider">Руководитель</dt><dd class="mt-1 text-base font-medium">Халтурина Евгения Дмитриевна</dd></div>
+          <div><dt class="text-xs font-medium uppercase tracking-wider">Организация</dt><dd class="mt-1 text-base font-medium">ООО «Диалог»</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ПРИНЦИПЫ -->
+<section id="principles" class="border-t border-border py-12 md:py-16">
+  <div class="mx-auto max-w-[1240px] px-4 md:px-6">
+    <div class="relative mb-8 md:mb-12"><div class="h-px w-full bg-border"></div><div class="absolute left-0 top-0 h-[2px] w-6 bg-primary"></div></div>
+    <h2 class="mb-8 md:mb-12 text-2xl sm:text-3xl lg:text-[2.35rem] font-semibold tracking-[-0.015em] leading-[1.25]">Принципы работы</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3">
+      <div class="p-6 sm:p-7 border-b border-border md:border-b-0 md:border-r">
+        <iconify-icon icon="lucide:file-check-2" class="mb-5 block text-[22px] text-primary"></iconify-icon>
+        <h3 class="mb-3 text-lg font-semibold leading-snug">Прозрачные договорные условия</h3>
+        <p class="text-sm leading-[1.55]">Каждое обязательство, регламент и зона ответственности обслуживающей компании чётко зафиксированы в договоре.</p>
+      </div>
+      <div class="p-6 sm:p-7 border-b border-border md:border-b-0 md:border-r">
+        <iconify-icon icon="lucide:calculator" class="mb-5 block text-[22px] text-primary"></iconify-icon>
+        <h3 class="mb-3 text-lg font-semibold leading-snug">Согласование объёмов и стоимости работ</h3>
+        <p class="text-sm leading-[1.55]">План текущего ремонта и перечень сезонных мероприятий утверждаются с участием собственников помещений.</p>
+      </div>
+      <div class="p-6 sm:p-7">
+        <iconify-icon icon="lucide:users-round" class="mb-5 block text-[22px] text-primary"></iconify-icon>
+        <h3 class="mb-3 text-lg font-semibold leading-snug">Взаимодействие с советами домов</h3>
+        <p class="text-sm leading-[1.55]">Регулярный прямой диалог с председателями и членами советов домов для оперативного решения текущих вопросов.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ЭТАПЫ -->
+<section id="steps" class="bg-card py-12 md:py-16">
+  <div class="mx-auto max-w-[1240px] px-4 md:px-6">
+    <div class="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-12">
+      <div class="lg:col-span-5 xl:col-span-4">
+        <h2 class="text-balance text-2xl sm:text-3xl lg:text-[2.35rem] font-semibold leading-tight tracking-tight">Этапы сотрудничества</h2>
+        <p class="mt-4 text-base leading-relaxed">Понятный и законодательно выверенный порядок перехода дома под обслуживание ООО «Диалог».</p>
+      </div>
+      <div class="relative lg:col-span-7 xl:col-span-8">
+        <div class="absolute bottom-4 left-[19px] top-4 hidden w-px bg-border sm:block"></div>
+        <div class="space-y-8 sm:space-y-10">
+          <div class="group relative flex flex-col gap-4 sm:flex-row sm:gap-6">
+            <div class="relative z-10 flex size-10 shrink-0 items-center justify-center rounded-md border border-border bg-card font-mono text-xs font-semibold">01</div>
+            <div class="flex-1 pt-1"><h3 class="text-lg sm:text-xl font-semibold leading-snug">Обращение</h3><p class="mt-2 text-sm sm:text-base leading-relaxed">Первичная консультация с инициативной группой или председателем совета дома, анализ технических параметров МКД.</p></div>
+          </div>
+          <div class="group relative flex flex-col gap-4 sm:flex-row sm:gap-6">
+            <div class="relative z-10 flex size-10 shrink-0 items-center justify-center rounded-md border border-border bg-card font-mono text-xs font-semibold">02</div>
+            <div class="flex-1 pt-1"><h3 class="text-lg sm:text-xl font-semibold leading-snug">Обсуждение и подготовка</h3><p class="mt-2 text-sm sm:text-base leading-relaxed">Проведение общего собрания собственников, формирование перечня необходимых работ и тарифа, подписание документов.</p></div>
+          </div>
+          <div class="group relative flex flex-col gap-4 sm:flex-row sm:gap-6">
+            <div class="relative z-10 flex size-10 shrink-0 items-center justify-center rounded-md border border-border bg-card font-mono text-xs font-semibold">03</div>
+            <div class="flex-1 pt-1"><h3 class="text-lg sm:text-xl font-semibold leading-snug">Начало работы по договору</h3><p class="mt-2 text-sm sm:text-base leading-relaxed">Приём технической документации дома, заключение договоров с ресурсоснабжающими организациями и запуск обслуживания.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ДОКУМЕНТЫ -->
+<section id="documents" class="border-b border-border py-16 md:py-20 lg:py-24">
+  <div class="mx-auto max-w-[1240px] px-4 sm:px-6">
+    <div class="relative mb-12 sm:mb-16"><div class="h-px w-full bg-border"></div><div class="absolute left-0 top-0 h-0.5 w-6 bg-primary"></div></div>
+    <div class="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-12">
+      <div class="lg:col-span-4">
+        <h2 class="text-balance text-2xl sm:text-3xl lg:text-4xl font-semibold tracking-tight">Документы</h2>
+        <p class="mt-4 text-sm sm:text-base leading-relaxed">Типовой договор на обслуживание доступен для скачивания.</p>
+      </div>
+      <div class="rounded-md border border-border bg-muted/40 p-2 sm:p-4 lg:col-span-8">
+        <div class="flex flex-col justify-between gap-4 p-4 sm:flex-row sm:items-center sm:p-5">
+          <div class="flex items-start gap-3.5">
+            <div class="mt-0.5 rounded-md border border-border bg-background p-2 text-primary"><iconify-icon icon="lucide:file-text" class="block size-5"></iconify-icon></div>
+            <div><h3 class="text-base sm:text-lg font-medium leading-snug">Типовой договор на обслуживание</h3><span class="mt-1 inline-block rounded-md border border-border bg-background px-2 py-0.5 text-xs">PDF</span></div>
+          </div>
+          <a href="docs/tipovoy-dogovor.pdf" download class="inline-flex h-9 shrink-0 items-center gap-2 self-end rounded-md border border-transparent px-3.5 text-sm font-medium text-primary hover:border-border hover:bg-background sm:self-center"><iconify-icon icon="lucide:download" class="size-4"></iconify-icon>Скачать документ</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<section id="contacts" class="py-16 lg:py-24">
+  <div class="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-12">
+      <div class="lg:col-span-5">
+        <h2 class="mb-8 text-2xl sm:text-3xl lg:text-4xl font-semibold tracking-tight">Контакты и приём граждан</h2>
+        <div class="divide-y divide-border"><div class="flex items-start gap-3.5 py-4"><iconify-icon icon="lucide:phone" class="mt-0.5 text-lg"></iconify-icon><div class="min-w-0 flex-1"><span class="mb-1 block text-xs font-medium uppercase tracking-wider">Телефон офиса:</span><a href="tel:+79195284882" class="text-base sm:text-lg font-medium hover:text-primary">+7 919 528-48-82</a></div></div><div class="flex items-start gap-3.5 py-4"><iconify-icon icon="lucide:mail" class="mt-0.5 text-lg"></iconify-icon><div class="min-w-0 flex-1"><span class="mb-1 block text-xs font-medium uppercase tracking-wider">Электронная почта:</span><a href="mailto:ukarnis@bk.ru" class="break-all text-base sm:text-lg font-medium hover:text-primary">ukarnis@bk.ru</a></div></div><div class="flex items-start gap-3.5 py-4"><iconify-icon icon="lucide:map-pin" class="mt-0.5 text-lg"></iconify-icon><div class="min-w-0 flex-1"><span class="mb-1 block text-xs font-medium uppercase tracking-wider">Офис на Сурикова:</span><p class="text-base sm:text-lg font-medium">г. Киров, ул. Сурикова, д. 19, офис 329А</p><p class="mt-1 text-sm">Приём: понедельник, с 09:00 до 13:00</p></div></div><div class="flex items-start gap-3.5 py-4"><iconify-icon icon="lucide:map-pin" class="mt-0.5 text-lg"></iconify-icon><div class="min-w-0 flex-1"><span class="mb-1 block text-xs font-medium uppercase tracking-wider">Офис на Ботанической:</span><p class="text-base sm:text-lg font-medium">ул. Ботаническая, д. 4</p><p class="mt-1 text-sm">Вход рядом с подъездом. Приём: суббота, с 09:00 до 13:00</p></div></div><div class="flex items-start gap-3.5 py-4"><iconify-icon icon="lucide:circle-alert" class="mt-0.5 text-lg"></iconify-icon><div class="min-w-0 flex-1"><span class="mb-1 block text-xs font-medium uppercase tracking-wider">Аварийно-диспетчерская служба:</span><a href="tel:754009" class="text-base sm:text-lg font-semibold hover:text-primary">75-40-09</a></div></div>
+        </div>
+      </div>
+      <div class="lg:col-span-7">
+        <div class="mb-3 flex gap-2" role="tablist" aria-label="Выбор офиса на карте">
+          <button type="button" data-map="0" class="map-tab h-10 rounded-sm border border-primary bg-primary px-4 text-sm font-medium text-primary-foreground">Сурикова, 19</button>
+          <button type="button" data-map="1" class="map-tab h-10 rounded-sm border border-border px-4 text-sm font-medium hover:bg-muted">Ботаническая, 4</button>
+        </div>
+        <div class="h-[320px] sm:h-[400px] lg:h-[480px] w-full overflow-hidden rounded-sm border border-border bg-muted">
+          <iframe id="map-frame" title="Карта офисов" src="https://yandex.ru/map-widget/v1/?text=%D0%9A%D0%B8%D1%80%D0%BE%D0%B2%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A1%D1%83%D1%80%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%2C%2019&z=16" class="h-full w-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <a id="map-link" href="https://yandex.ru/maps/?text=%D0%9A%D0%B8%D1%80%D0%BE%D0%B2%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A1%D1%83%D1%80%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%2C%2019" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline">Открыть на Яндекс Картах<iconify-icon icon="lucide:arrow-up-right"></iconify-icon></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ЗАКОН -->
+<section id="law" class="bg-card py-12 md:py-16">
+  <div class="mx-auto max-w-[1240px] px-4 sm:px-6">
+    <div class="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-12">
+      <div class="lg:col-span-4">
+        <span class="mb-4 inline-block rounded-md border border-border bg-background px-2.5 py-1 text-xs font-medium">Важно знать собственникам</span>
+        <h2 class="text-2xl sm:text-3xl font-semibold leading-tight tracking-tight">СНИЛС в бюллетене для голосования</h2>
+        <p class="mt-4 text-sm leading-relaxed">С 1 сентября 2025 года действуют требования Минстроя России к оформлению протоколов общих собраний собственников.</p>
+      </div>
+      <div class="lg:col-span-8">
+        <div class="rounded-md border border-border bg-background p-5 sm:p-7">
+          <p class="text-xs font-medium uppercase tracking-wider">Приказ Минстроя России от 30.04.2025 № 266/пр, Приложение № 1, п. 17</p>
+          <blockquote class="mt-4 space-y-3 border-l-2 border-primary pl-4 text-sm sm:text-base leading-relaxed">
+            <p>17. В случае проведения общего собрания без использования системы с протоколом общего собрания также оформляются и размещаются в системе следующие документы:</p>
+            <p>…</p>
+            <p>е) письменные решения (бюллетени) собственников помещений и (или) их представителей, принявших участие в проведенном общем собрании, содержащие сведения о таких лицах: для юридических лиц указываются полное наименование и ОГРН юридического лица; для физических лиц указываются фамилия, имя, отчество (при наличии) в соответствии с документом, удостоверяющим личность гражданина; <strong class="font-semibold text-foreground">страховой номер индивидуального лицевого счета, содержащийся в страховом свидетельстве обязательного пенсионного страхования</strong>; номер принадлежащего ему на праве собственности помещения в многоквартирном доме (при наличии), номер и дата государственной регистрации права собственности на помещение в многоквартирном доме, доля в праве собственности на помещение и его общая площадь, наименование и реквизиты документа, удостоверяющего полномочия представителя собственника помещения в многоквартирном доме, подпись собственника помещения в многоквартирном доме или его представителя, дату их заполнения, а также сведения о волеизъявлении собственников помещений в многоквартирном доме или их представителей.</p>
+          </blockquote>
+          <p class="mt-4 text-xs">Ссылка на норму: часть 10 статьи 47.1 Жилищного кодекса РФ. Приказ вступил в силу 1 сентября 2025 года (зарегистрирован в Минюсте России 30.05.2025 № 82451).</p>
+          <a href="https://pravo.ppt.ru/prikaz/minstroy/n-266-pr-347773" target="_blank" rel="noopener" class="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline">Полный текст приказа<iconify-icon icon="lucide:arrow-up-right"></iconify-icon></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ПОДВАЛ -->
+<footer class="bg-primary text-primary-foreground">
+  <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:py-16">
+    <div class="grid grid-cols-1 gap-8 md:grid-cols-12 lg:gap-12">
+      <div class="flex flex-col items-start gap-4 md:col-span-4">
+        <a href="#top" class="inline-flex items-center gap-3 hover:opacity-80" aria-label="ООО «Диалог» — наверх">
+          <span class="flex size-12 items-center justify-center border border-white/60 font-mono text-sm font-semibold">Д</span>
+          <span class="flex flex-col leading-none"><span class="text-base font-semibold">Диалог</span><span class="mt-1 text-[10px] font-medium uppercase tracking-[0.14em] text-white/70">Обслуживание домов</span></span>
+        </a>
+        <div class="space-y-1"><p class="text-base font-semibold">ООО «Диалог»</p><p class="text-sm text-white/70">Руководитель: Халтурина Евгения Дмитриевна</p></div>
+        <p class="max-w-sm text-xs text-white/70">Профессиональное обслуживание многоквартирных домов, обеспечение надёжной эксплуатации инженерных сетей.</p>
+      </div>
+      <div class="flex flex-col gap-4 md:col-span-4">
+        <h3 class="text-xs font-semibold uppercase tracking-wider text-white/60">Контакты и служба связи</h3>
+        <div class="space-y-3 text-sm"><div class="flex items-start gap-2.5"><iconify-icon icon="lucide:map-pin" class="mt-0.5"></iconify-icon><span>г. Киров, ул. Сурикова, д. 19, офис 329А (пн, 09:00–13:00)</span></div><div class="flex items-start gap-2.5"><iconify-icon icon="lucide:map-pin" class="mt-0.5"></iconify-icon><span>ул. Ботаническая, д. 4 (сб, 09:00–13:00)</span></div><a href="tel:+79195284882" class="flex items-start gap-2.5 hover:underline"><iconify-icon icon="lucide:phone" class="mt-0.5"></iconify-icon><span>+7 919 528-48-82</span></a><a href="mailto:ukarnis@bk.ru" class="flex items-start gap-2.5 hover:underline"><iconify-icon icon="lucide:mail" class="mt-0.5"></iconify-icon><span>ukarnis@bk.ru</span></a><div class="border-t border-white/20 pt-3"><div class="mb-1 text-xs font-medium text-white/60">Аварийно-диспетчерская служба:</div><a href="tel:754009" class="inline-flex items-center gap-2 font-semibold hover:underline"><iconify-icon icon="lucide:circle-alert"></iconify-icon>75-40-09</a></div></div>
+      </div>
+      <div class="flex flex-col gap-4 md:col-span-4">
+        <h3 class="text-xs font-semibold uppercase tracking-wider text-white/60">Разделы сайта</h3>
+        <ul class="space-y-2 text-sm text-white/80">
+          <li><a href="#documents" class="hover:text-white hover:underline">Документы</a></li>
+          <li><a href="#about" class="hover:text-white hover:underline">О компании</a></li>
+          <li><a href="#law" class="hover:text-white hover:underline">Важно знать</a></li>
+          <li><a href="#contacts" class="hover:text-white hover:underline">Контакты</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-12 flex flex-col gap-4 border-t border-white/20 pt-6 text-xs text-white/60 sm:flex-row sm:items-center sm:justify-between">
+      <p>© 2026 ООО «Диалог». Деятельность по обслуживанию многоквартирных домов в г. Кирове.</p>
+      <p class="tabular-nums">Редакция документов: 15.01.2026</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Мобильное меню
+  const burger = document.getElementById('burger');
+  const menu = document.getElementById('mobile-menu');
+  burger.addEventListener('click', () => {
+    const open = menu.classList.toggle('hidden') === false;
+    burger.setAttribute('aria-expanded', open);
+  });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    menu.classList.add('hidden'); burger.setAttribute('aria-expanded', false);
+  }));
+
+  // Подсветка активного пункта меню при прокрутке
+  const links = document.querySelectorAll('.nav-link');
+  const map = {};
+  links.forEach(l => map[l.getAttribute('href').slice(1)] = l);
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        links.forEach(l => l.classList.remove('is-active'));
+        if (map[e.target.id]) map[e.target.id].classList.add('is-active');
+      }
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  Object.keys(map).forEach(id => { const s = document.getElementById(id); if (s) io.observe(s); });
+
+  // Переключатель офисов на карте
+  const maps = [
+    { src: 'https://yandex.ru/map-widget/v1/?text=%D0%9A%D0%B8%D1%80%D0%BE%D0%B2%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A1%D1%83%D1%80%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%2C%2019&z=16', link: 'https://yandex.ru/maps/?text=%D0%9A%D0%B8%D1%80%D0%BE%D0%B2%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A1%D1%83%D1%80%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%2C%2019' },
+    { src: 'https://yandex.ru/map-widget/v1/?text=%D0%9A%D0%B8%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C%20%D0%9A%D0%B8%D1%80%D0%BE%D0%B2%D0%BE-%D0%A7%D0%B5%D0%BF%D0%B5%D1%86%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D1%8F%20%D0%A8%D1%83%D1%82%D0%BE%D0%B2%D1%89%D0%B8%D0%BD%D0%B0%2C%20%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%204&z=16', link: 'https://yandex.ru/maps/?text=%D0%9A%D0%B8%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C%20%D0%9A%D0%B8%D1%80%D0%BE%D0%B2%D0%BE-%D0%A7%D0%B5%D0%BF%D0%B5%D1%86%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D1%8F%20%D0%A8%D1%83%D1%82%D0%BE%D0%B2%D1%89%D0%B8%D0%BD%D0%B0%2C%20%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%204' }
+  ];
+  document.querySelectorAll('.map-tab').forEach(btn => btn.addEventListener('click', () => {
+    const m = maps[btn.dataset.map];
+    document.getElementById('map-frame').src = m.src;
+    document.getElementById('map-link').href = m.link;
+    document.querySelectorAll('.map-tab').forEach(b => {
+      const on = b === btn;
+      b.classList.toggle('bg-primary', on); b.classList.toggle('text-primary-foreground', on);
+      b.classList.toggle('border-primary', on); b.classList.toggle('border-border', !on);
+    });
+  }));
+</script>
+</body>
+</html>
